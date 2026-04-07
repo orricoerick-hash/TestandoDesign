@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de Cartões</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+      
+<header class="bg-primary text-white text-center p-4">
+
+<h1>Trabalhos de Interface Web</h1>
+<p>Trabalhos desenvolvidos durante o semestre</p>
+
+</header>
+
+<nav class="navigation">
+    
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<ul class="navbar-nav">
+ 
+<li class="nav-item">
+<a class="nav-link" href="index.html">Apresentação</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="editor.html">Editor de Cartão</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Trabalho 2</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Trabalho 3</a>
+</li>
+
+</ul>
+
+</div>
+
+</nav>
+
+</nav>
+
+<main class="editor">
+
+
+<section class="formulario">
+
+<h2>Personalizar Cartão</h2>
+
+<label for="corFundoCartao">Cor de Fundo do Cartão</label>
+
+<select id="corFundoCartao">
+
+<option value="aniversario">Aniversário</option>
+<option value="natal">Natal</option>
+<option value="pascoa">Páscoa</option>
+<option value="cantinhoFesta">Cantinho Festa</option>
+<option value="cantinhoFesta1">Cantinho Festa1</option>
+
+</select>
+
+<label for="mensagem"></label>
+<input type="text" id="mensagem" maxlength="40" placeholder="Digite sua mensagem">
+
+<label>Cor do texto</label>
+<input type="color" id="corTexto">
+
+<label>Tamanho da fonte</label>
+<input type="range" min="20" max="50" id="tamanho">
+
+<label for="imagem">Adicionar imagem</label>
+<select id="imagem">
+
+<option value="cartaoImagem/aniversario.jpg">Aniversário</option>
+<option value="cartaoImagem/natal.jpg">Natal</option>
+<option value="cartaoImagem/pascoa.jpg">Páscoa</option>
+<option value="cartaoImagem/cantinhoFesta.jpg">Cantinho Festa</option>
+<option value="cartaoImagem/cantinhoFesta1.jpg">Cantinho Festa1</option>
+
+</select>
+
+<label for="emoji">Escolha um emoji</label>
+<select id="emoji">
+
+<option value="">Nenhum</option>
+<option value="🎂">🎂 Aniversário</option>
+<option value="🎄">🎄 Natal</option>
+<option value="🐰">🐰 Páscoa</option>
+<option value="🎉">🎉 Festa</option>
+<option value="❤️">❤️ Amor</option>
+
+</select>
+
+</section>
+
+<section class="cartao">
+
+<div id="cartao">
+
+<h2 id="textoCartao">Sua mensagem</h2>
+
+<img id="cartaoImagem" src="cartaoImagem/aniversario.jpg" alt="Imagem do cartão">
+
+<div id="emojiCartao">
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<script src="js/script.js"></script>
+
+<footer class="bg-dark text-white text-center p-3 mt-4">
+
+<p>Acadêmico Erick Freitas Orrico</p>
+<p>Disciplina Design de Interação - 2026 - IFRS</p>
+
+</footer>
+     
+</body>
+</html>

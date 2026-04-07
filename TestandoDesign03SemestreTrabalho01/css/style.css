@@ -1,0 +1,131 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    }
+    
+    body{
+    font-family:Arial;
+    background:#f4f4f4;
+    }
+    
+    /* cabeçalho */
+    
+    header{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    }
+    
+    /* menu */
+    
+    nav{
+    background:#34495e;
+    }
+    
+    nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    }
+    
+    nav li{
+    margin:15px;
+    }
+    
+    nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    }
+    
+    /* main */
+    
+    main{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+    background:white;
+    justify-content:center;
+    /*text-align:center;*/
+    }
+    
+    /* footer */
+    
+    footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+    }
+    
+    /* editor */
+    
+    .editor{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    }
+    
+    .formulario{
+    flex:1;
+    min-width:250px;
+    }
+    
+    .cartao{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    }
+    
+    #imagemCartao{
+    
+    max-width:140px;
+    margin-bottom:10px;
+    
+    }
+    
+    #textoCartao{
+    
+    font-size:24px;
+    
+    }
+    
+    /* cartão */
+    
+    #cartao{
+    width:350px;
+    height:450px;
+    border-radius:10px;
+    background:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+    
+    text-align:center;
+    padding:20px;
+    
+    }
+    
+    /* responsivo */
+    
+    @media(max-width:700px){
+    
+    .editor{
+    flex-direction:column;
+    }
+    
+    }
+    
+    #emojiCartao{
+    
+    font-size:40px;
+    margin-top:10px;
+    
+    }
